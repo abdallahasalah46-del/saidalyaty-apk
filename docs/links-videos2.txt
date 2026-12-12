@@ -1,0 +1,16 @@
+فيديوهات شرح مشروع صيدليتي
+
+1) Node.js و SQLite — 26:35
+https://abdallahasalah46-del.github.io/saidalyaty-apk/videos2/video-1.mp4
+
+2) واجهة React — 26:42
+https://abdallahasalah46-del.github.io/saidalyaty-apk/videos2/video-2.mp4
+
+3) من موقع لتطبيق أندرويد — 23:33
+https://abdallahasalah46-del.github.io/saidalyaty-apk/videos2/video-3.mp4
+
+4) الشامل: الموقع والتطبيق من الفكرة للتسليم — 43:14
+https://abdallahasalah46-del.github.io/saidalyaty-apk/videos2/video-4.mp4
+
+صفحة فيها الأربعة:
+https://abdallahasalah46-del.github.io/saidalyaty-apk/videos2/
